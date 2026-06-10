@@ -1,0 +1,6 @@
+{
+    "XGBoost": 0.9646,
+    "Tuned_Random_Forest": 0.9444,
+    "Baseline_Logistic_Regression": 0.836721172277966,
+    "Baseline_Random_Forest": 0.8980310696922907
+}

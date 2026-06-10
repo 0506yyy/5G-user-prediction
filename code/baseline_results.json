@@ -1,0 +1,249 @@
+{
+    "logistic_regression": {
+        "model": "Logistic Regression",
+        "accuracy": 0.77835625,
+        "precision": 0.04370911678572406,
+        "recall": 0.7533018867924528,
+        "f1": 0.08262410430193755,
+        "auc": 0.836721172277966,
+        "confusion_matrix": [
+            [
+                122940,
+                34940
+            ],
+            [
+                523,
+                1597
+            ]
+        ]
+    },
+    "random_forest": {
+        "model": "Random Forest",
+        "accuracy": 0.84255,
+        "precision": 0.06289784783267657,
+        "recall": 0.7830188679245284,
+        "f1": 0.1164421997755331,
+        "auc": 0.8980310696922907,
+        "confusion_matrix": [
+            [
+                133148,
+                24732
+            ],
+            [
+                460,
+                1660
+            ]
+        ]
+    },
+    "random_forest_feature_importance": [
+        {
+            "feature": "num_37",
+            "importance": 0.23505763942535185
+        },
+        {
+            "feature": "num_3",
+            "importance": 0.2108587761328512
+        },
+        {
+            "feature": "cat_12",
+            "importance": 0.08097092984140966
+        },
+        {
+            "feature": "num_4",
+            "importance": 0.07926719398246179
+        },
+        {
+            "feature": "cat_0",
+            "importance": 0.0646216382533904
+        },
+        {
+            "feature": "num_10",
+            "importance": 0.03121981996423223
+        },
+        {
+            "feature": "cat_11",
+            "importance": 0.02711036480029145
+        },
+        {
+            "feature": "num_0",
+            "importance": 0.021512022454671407
+        },
+        {
+            "feature": "cat_1",
+            "importance": 0.016802131373484894
+        },
+        {
+            "feature": "cat_10",
+            "importance": 0.01641871455338808
+        },
+        {
+            "feature": "num_32",
+            "importance": 0.016067459935453696
+        },
+        {
+            "feature": "num_30",
+            "importance": 0.0154643293893942
+        },
+        {
+            "feature": "num_1",
+            "importance": 0.014925648085065652
+        },
+        {
+            "feature": "num_11",
+            "importance": 0.014891876259040917
+        },
+        {
+            "feature": "num_2",
+            "importance": 0.012166206249618573
+        },
+        {
+            "feature": "num_6",
+            "importance": 0.011438480749428584
+        },
+        {
+            "feature": "num_8",
+            "importance": 0.0107943406051944
+        },
+        {
+            "feature": "num_26",
+            "importance": 0.010699265877984318
+        },
+        {
+            "feature": "num_7",
+            "importance": 0.01029596107031369
+        },
+        {
+            "feature": "num_25",
+            "importance": 0.00967629098858293
+        },
+        {
+            "feature": "cat_9",
+            "importance": 0.00777473458076944
+        },
+        {
+            "feature": "num_22",
+            "importance": 0.0073417203894345345
+        },
+        {
+            "feature": "num_36",
+            "importance": 0.006752281059258145
+        },
+        {
+            "feature": "num_5",
+            "importance": 0.006729497645176936
+        },
+        {
+            "feature": "cat_4",
+            "importance": 0.006298592003903141
+        },
+        {
+            "feature": "num_9",
+            "importance": 0.006200424869762384
+        },
+        {
+            "feature": "num_29",
+            "importance": 0.006121367166907288
+        },
+        {
+            "feature": "num_33",
+            "importance": 0.005904499396113285
+        },
+        {
+            "feature": "num_21",
+            "importance": 0.00553600802132006
+        },
+        {
+            "feature": "num_31",
+            "importance": 0.0048091968632908745
+        },
+        {
+            "feature": "num_19",
+            "importance": 0.0037690123150863055
+        },
+        {
+            "feature": "num_27",
+            "importance": 0.003546194471564013
+        },
+        {
+            "feature": "cat_2",
+            "importance": 0.0035295009464524018
+        },
+        {
+            "feature": "num_35",
+            "importance": 0.0032629827859901477
+        },
+        {
+            "feature": "cat_6",
+            "importance": 0.003010782622151627
+        },
+        {
+            "feature": "num_18",
+            "importance": 0.002930003241345637
+        },
+        {
+            "feature": "num_15",
+            "importance": 0.0020097022866032996
+        },
+        {
+            "feature": "num_12",
+            "importance": 0.001568487540623721
+        },
+        {
+            "feature": "num_13",
+            "importance": 0.0009141916341150305
+        },
+        {
+            "feature": "num_23",
+            "importance": 0.0009076689328358993
+        },
+        {
+            "feature": "num_17",
+            "importance": 0.0008240612356858587
+        }
+    ],
+    "train_samples": 640000,
+    "test_samples": 160000,
+    "features": [
+        "num_3",
+        "num_4",
+        "num_2",
+        "num_10",
+        "num_37",
+        "num_1",
+        "num_7",
+        "num_0",
+        "num_8",
+        "num_6",
+        "num_36",
+        "num_9",
+        "num_5",
+        "num_11",
+        "num_31",
+        "num_30",
+        "num_29",
+        "num_32",
+        "cat_1",
+        "num_26",
+        "num_22",
+        "num_27",
+        "num_33",
+        "cat_0",
+        "num_25",
+        "num_19",
+        "num_35",
+        "cat_12",
+        "cat_6",
+        "num_18",
+        "num_21",
+        "cat_2",
+        "num_15",
+        "cat_4",
+        "num_12",
+        "cat_9",
+        "cat_11",
+        "num_23",
+        "num_13",
+        "cat_10",
+        "num_17"
+    ]
+}
